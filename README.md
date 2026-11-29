@@ -2,7 +2,7 @@
 
 **Ask for what you need, give what you can. Mutual aid for anyone, anywhere: money, time, skills or advice.**
 
-[Live site](https://helpbless.com) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://helpbless.com) · [Three minute film](https://youtu.be/LZI7gpIyCQo) · Built and run by [Mark King](https://markdeleapking.com)
 
 ![How HelpBLESS works](screenshots/desktop.png)
 
@@ -18,6 +18,12 @@ A surprise bill or a late paycheck can happen to anyone, but asking for help is 
 - **Thank someone.** Send a free thank-you or a gift to a teacher, nurse, coach or neighbour.
 - **Payments through Stripe and PayPal,** with receipts, monthly giving and payouts to the person who asked.
 - **Writing help on the device.** An optional "polish my post" button uses the browser's built-in AI model, so a person's story never leaves their computer for that step.
+
+## Watch it
+
+A three minute film on how asking and giving work.
+
+<a href="https://youtu.be/LZI7gpIyCQo"><img src="screenshots/film.jpg" alt="HelpBLESS film on YouTube" width="640"></a>
 
 ## Architecture
 
