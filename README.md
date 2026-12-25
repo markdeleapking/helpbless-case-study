@@ -2,7 +2,7 @@
 
 **Ask for what you need, give what you can. Mutual aid for anyone, anywhere: money, time, skills or advice.**
 
-[Live site](https://helpbless.com) · [Three minute film](https://youtu.be/LZI7gpIyCQo) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://helpbless.com) · [Three minute film](https://youtu.be/LZI7gpIyCQo) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![How HelpBLESS works](screenshots/desktop.png)
 
